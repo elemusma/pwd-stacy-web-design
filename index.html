@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stacy W. Jackson, MAI, ARA | Agricultural Real Estate Expert Witness</title>
+  <meta name="description" content="Stacy W. Jackson is an agricultural real estate expert witness with 25 years valuing farms, ranches, timberland, and conservation easements across TX, AR, LA, and OK.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="accordion.css">
+  <link rel="stylesheet" href="blog.css">
+  <link rel="stylesheet" href="body.css">
+  <link rel="stylesheet" href="btn.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="content-cards-image.css">
+  <link rel="stylesheet" href="content-page.css">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="gutenberg.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="how-it-works.css">
+  <link rel="stylesheet" href="img.css">
+  <link rel="stylesheet" href="intro.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="nav-mobile.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="photo-gallery.css">
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="products-single.css">
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="sidebar.css">
+  <link rel="stylesheet" href="social-icons.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="typewriter.css">
+  <link rel="stylesheet" href="woocommerce.css">
+  <style>
+    :root {
+      --accent-primary: #fad383;
+      --accent-primary-rgb: 250, 211, 131;
+      --accent-secondary: #112c18;
+      --accent-secondary-rgb: 17, 44, 24;
+      --accent-tertiary: #bd9231;
+      --accent-tertiary-rgb: 189, 146, 49;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p {
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .bg-accent-secondary {
+      background: var(--accent-secondary);
+    }
+
+    .bg-black {
+      background: var(--bg-black);
+    }
+
+    .bg-accent {
+      background: var(--accent-primary);
+      color: #111;
+    }
+
+    .text-accent {
+      color: var(--accent-primary);
+    }
+
+    .bold {
+      font-weight: 700;
+    }
+
+    .border-radius {
+      border-radius: var(--border-radius);
+    }
+
+    .overflow-h {
+      overflow: hidden;
+    }
+
+    .desktop-hidden {
+      display: none;
+    }
+
+    .header-nav {
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+    }
+
+    .menu {
+      align-items: center;
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding: 8rem 0 3rem;
+      overflow: hidden;
+    }
+
+    .hero .bg-img {
+      filter: saturate(0.9) contrast(1.05);
+    }
+
+    .stats h2 {
+      font-size: clamp(2.25rem, 5vw, 3.25rem);
+    }
+
+    .col-hover > div {
+      min-height: 420px;
+      transition: transform 0.25s ease;
+    }
+
+    .col-hover:hover > div {
+      transform: translateY(-6px);
+    }
+
+    .gallery-flex img {
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+    }
+
+    .accordion {
+      padding: 1.25rem 2rem 1.25rem 0;
+    }
+
+    .accordion .button {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+
+    .accordion .chevron {
+      right: 0;
+      top: 1.4rem;
+      width: 14px;
+      transition: transform 0.25s ease;
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease;
+    }
+
+    .accordion.active .chevron {
+      transform: rotate(90deg);
+    }
+
+    .accordion.active .accordion-content {
+      max-height: 300px;
+    }
+
+    .modal-custom {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(0, 0, 0, 0.75);
+      transition: opacity 0.2s ease;
+    }
+
+    .modal-custom.is-open {
+      opacity: 1 !important;
+      pointer-events: auto !important;
+    }
+
+    .modal-content-custom {
+      width: min(90vw, 440px);
+      margin-left: auto;
+      position: relative;
+      overflow-y: auto;
+    }
+
+    .close-custom {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      font-size: 2rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .nav-toggle .line-1,
+    .nav-toggle .line-2,
+    .nav-toggle .line-3 {
+      width: 28px;
+      height: 2px;
+      background: var(--accent-primary);
+      margin: 6px auto;
+      border-radius: 10px;
+    }
+
+    .gform_wrapper input,
+    .gform_wrapper textarea {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+    }
+
+    .gform_wrapper label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+
+    .gform_wrapper .gfield {
+      margin-bottom: 1rem;
+    }
+
+    .gform_button {
+      border: 0;
+    }
+
+    .divider {
+      width: 110px;
+      height: 4px;
+      background: var(--accent-primary);
+      border-radius: 999px;
+    }
+
+    .si svg {
+      width: 32px;
+      height: 32px;
+    }
+
+    @media (max-width: 991.98px) {
+      .mobile-hidden {
+        display: none !important;
+      }
+
+      .desktop-hidden {
+        display: block;
+      }
+
+      .header-nav {
+        background: rgba(0, 0, 0, 0.8);
+      }
+
+      .gallery-flex {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem !important;
+      }
+
+      .gallery-flex > div {
+        margin: 0 !important;
+      }
+
+      .gallery-flex > div img {
+        transform: none !important;
+        width: 100%;
+        height: 180px !important;
+        object-fit: cover;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      h1 {
+        max-width: none;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-top: 7rem;
+      }
+
+      .header-nav .btn-main {
+        font-size: 11px;
+      }
+
+      .gallery-flex {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header-nav w-100 position-fixed" style="top:0;left:0;z-index:10;">
+    <div class="nav">
+      <div class="container">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-lg-3 col-md-4 col-4 text-center" style="padding: 0px 10px 10px; border-top: 5px solid black; background: white; border-bottom-left-radius: 25px; border-bottom-right-radius: 25px;">
+            <a href="/" title="Stacy W. Jackson - Agricultural Real Estate Expert Witness">
+              <div id="logoMain" style="min-width:100px;width:90%;transition:all .25s ease-in-out;">
+                <img src="Logo.png" alt="Stacy W. Jackson Expert Witness logo">
+              </div>
+            </a>
+          </div>
+
+          <div class="col-7 text-center mobile-hidden">
+            <div class="d-flex justify-content-end h-100">
+              <div class="menu-primary-container">
+                <ul id="menu-primary" class="menu list-unstyled mb-0 d-flex">
+                  <li><a href="/services/expert-witness/">Expert Witness Services</a></li>
+                  <li><a href="/services/agricultural-land-valuation/">Agricultural Valuation</a></li>
+                  <li><a href="/services/eminent-domain/">Eminent Domain</a></li>
+                  <li><a href="/about/">About</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-3 text-center desktop-hidden">
+            <a id="mobileMenuToggle" class="openModalBtnCustom nav-toggle" data-modal-id="mobileMenu" title="mobile menu nav toggle">
+              <div style="padding:10px 0;">
+                <div class="line-1"></div>
+                <div class="line-2"></div>
+                <div class="line-3"></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-2 col-5 text-white bold text-lg-start text-end" style="padding-left:0;">
+            <div><a class="small" style="margin:0;" href="#expert-opinion"><span class="btn-main">Retain Expert →</span></a></div>
+            <a href="tel:9368009499" class="text-link d-inline-block phone text-shadow">(903) 820-8499</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="position-relative hero bg-accent-secondary d-flex align-items-end">
+      <picture>
+        <source type="image/webp" srcset="Image-01.png">
+        <img src="Image-01.png" alt="Stacy W. Jackson Agricultural Real Estate Expert Witness" class="position-absolute bg-img" style="width:98%;height:98%;top:1%;left:1%;object-fit:cover;pointer-events:none;border-radius:16px;">
+      </picture>
+      <div class="position-absolute h-50" style="bottom:1%;left:1%;width:98%;border-radius:16px;background:linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%);"></div>
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 text-white">
+            <h1 class="text-shadow">Win Your Land Valuation Case Even When the Rural Property Data Seems Impossible to Untangle<br><span class="h2 d-block mt-2">Agricultural Real Estate Expert Witness</span></h1>
+            <div class="d-flex flex-wrap bold" style="padding-bottom:25px;">
+              <div class="col-lg-6" style="padding-left:0;">
+                <p class="text-shadow">25 years valuing farms, ranches, and timberland for courts. MAI and ARA certified. Serving TX, AR, LA, and OK for plaintiff and defense matters in eminent domain, conservation easements, and diminution in value disputes.</p>
+              </div>
+              <div class="col-lg-3" style="padding-left:0;">
+                <a class="btn-main d-inline-block small contact-expert" href="#expert-opinion" style="margin-left:0;">Get Expert Opinion</a>
+                <a class="btn-main white d-inline-block small cv-download mt-2" href="/wp-content/uploads/2026/Stacy-Jackson-CV.pdf" target="_blank">CV Download</a>
+                <div style="margin:15px 0;">
+                  <span>Call Expert: </span>
+                  <a href="tel:9038208499" class="text-link d-inline-block phone">(903) 820-8499</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="position-relative bg-accent-secondary" style="padding:100px 0 50px;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="w-100 d-flex flex-wrap justify-content-center">
+            <div class="col-lg-2 col-6 text-white text-center"><div class="stats"><h2 class="text-accent h1" style="margin-top:0;">25</h2><p>Years in Practice</p></div></div>
+            <div class="col-lg-2 col-6 text-white text-center"><div class="stats"><h2 class="text-accent h1" style="margin-top:0;">4</h2><p>States Served: TX, AR, LA, OK</p></div></div>
+            <div class="col-lg-2 col-6 text-white text-center"><div class="stats"><h2 class="text-accent h1" style="margin-top:0;">2</h2><p>Designations: MAI &amp; ARA</p></div></div>
+            <div class="col-lg-2 col-6 text-white text-center"><div class="stats"><h2 class="text-accent h1" style="margin-top:0;">1</h2><p>MBA – Pepperdine University</p></div></div>
+            <div class="col-lg-2 col-6 text-white text-center"><div class="stats"><h2 class="text-accent h1" style="margin-top:0;">15+</h2><p>Rural Asset Case Types</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUTHORITY BLOCK -->
+    <section class="position-relative bg-accent-secondary" style="padding:50px 0;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="w-100 d-flex flex-wrap">
+            <div class="col-md-6" style="margin:15px 0;">
+              <picture>
+                <source type="image/webp" srcset="Image-02.png">
+                <img src="Image-02.png" alt="Stacy W. Jackson agricultural real estate leadership" style="border-radius:16px;object-fit:cover;" class="w-100 h-100">
+              </picture>
+            </div>
+            <div class="col-md-6" style="margin:15px 0;">
+              <div class="bg-accent" style="border-radius:16px;padding:50px 15px;">
+                <h2>Stacy's Authority in Agricultural Real Estate Valuation</h2>
+                <p style="color:#111;">Stacy W. Jackson is a court-recognized appraiser and real estate consultant with 25 years of hands-on experience valuing farms, ranches, timberland, conservation easements, and complex rural assets throughout Texas, Arkansas, Louisiana, and Oklahoma. As a principal at Lewis &amp; Seely Appraisals, LLC, he handles the exact property types and dispute scenarios that appear in litigation from eminent domain condemnations to IRS easement deductions to fire damage claims.</p>
+                <div class="d-flex align-items-center col-lg-9" style="margin:25px 0;">
+                  <img src="Icon-01.png" style="width:45px;height:45px;margin-right:15px;" alt="">
+                  <p class="bold" style="margin:0;color:#111;">MAI &amp; ARA Designations are The Two Most Trusted Credentials in Real Estate and Agricultural Appraisal</p>
+                </div>
+                <div class="d-flex align-items-center col-lg-9" style="margin-bottom:25px;">
+                  <img src="Icon-02.png" style="width:45px;height:45px;margin-right:15px;" alt="">
+                  <p class="bold" style="margin:0;color:#111;">Deep Expertise in Eminent Domain, Conservation Easements, and Diminution in Value</p>
+                </div>
+                <div class="d-flex align-items-center col-lg-9" style="margin-bottom:25px;">
+                  <img src="Icon-03.png" style="width:45px;height:45px;margin-right:15px;" alt="">
+                  <p class="bold" style="margin:0;color:#111;">25 Years Valuing Farms, Ranches, Timberland, and Complex Rural Assets for Courts</p>
+                </div>
+                <a class="btn-main d-inline-block small contact-expert" href="#expert-opinion">Get Expert Opinion</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="position-relative bg-accent-secondary" style="padding:100px 0;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 text-center text-white" style="padding-bottom:50px;">
+            <h2>Agricultural Real Estate Expert Witness Services</h2>
+          </div>
+          <div class="w-100 d-flex flex-wrap">
+            <a href="/services/expert-witness/" class="col-md-6 col-hover h-auto" style="margin:15px 0;">
+              <div class="position-relative h-100 overflow-h d-flex align-items-end" style="border-radius:16px;padding:0 15px;">
+                <img src="Service-01.png" alt="Expert witness agricultural real estate disputes" style="top:0;left:0;object-fit:cover;" class="w-100 h-100 position-absolute">
+                <div class="position-absolute w-100 h-100" style="top:0;left:0;opacity:1;background:linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);"></div>
+                <div class="position-relative text-white" style="padding-top:190px;padding-bottom:24px;">
+                  <div style="text-shadow:0 0 3px black;">
+                    <h3 style="font-size:1.4rem;">Expert Witness &amp; Litigation Support</h3>
+                    <p class="bold">Testifying and consulting expert in agricultural land valuation, eminent domain, conservation easements, diminution in value, timberland disputes, and federal land acquisition matters.</p>
+                  </div>
+                  <span class="btn-main">Learn More</span>
+                </div>
+              </div>
+            </a>
+            <a href="/services/consulting/" class="col-md-6 col-hover h-auto" style="margin:15px 0;">
+              <div class="position-relative h-100 overflow-h d-flex align-items-end" style="border-radius:16px;padding:0 15px;">
+                <img src="Service-02.png" alt="Consulting and case analysis agricultural real estate" style="top:0;left:0;object-fit:cover;" class="w-100 h-100 position-absolute">
+                <div class="position-absolute w-100 h-100" style="top:0;left:0;opacity:1;background:linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);"></div>
+                <div class="position-relative text-white" style="padding-top:190px;padding-bottom:24px;">
+                  <div style="text-shadow:0 0 3px black;">
+                    <h3 style="font-size:1.4rem;">Consulting &amp; Case Analysis</h3>
+                    <p class="bold">Pre-litigation consulting on property valuation methodology, comparable sales analysis, IRS easement deduction reviews, Yellow Book assignments, and damage assessments for rural and agricultural properties.</p>
+                  </div>
+                  <span class="btn-main">Learn More</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANIZATIONS -->
+    <section class="position-relative bg-accent-secondary text-white" style="padding:0 0 75px;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="w-100 d-flex flex-wrap">
+            <div class="col-lg-3 col-6 d-flex h-auto text-center"><div><img src="Organization-01.png" alt="Appraisal Institute" class="w-75 mx-auto" style="height:150px;object-fit:contain;"><div><h2 style="margin-top:0;font-size:1.5rem">Appraisal Institute</h2></div></div></div>
+            <div class="col-lg-3 col-6 d-flex h-auto text-center"><div><img src="Organization-02.png" alt="ASFMRA" class="w-75 mx-auto" style="height:150px;object-fit:contain;"><div><h2 style="margin-top:0;font-size:1.5rem">ASFMRA</h2></div></div></div>
+            <div class="col-lg-3 col-6 d-flex h-auto text-center"><div><img src="Organization-03.png" alt="SEAK Expert Witness Directory" class="w-75 mx-auto" style="height:150px;object-fit:contain;"><div><h2 style="margin-top:0;font-size:1.5rem">SEAK Expert Witness Directory</h2></div></div></div>
+            <div class="col-lg-3 col-6 d-flex h-auto text-center"><div><img src="Organization-04.png" alt="Lewis &amp; Seely Appraisals LLC" class="w-75 mx-auto" style="height:150px;object-fit:contain;"><div><h2 style="margin-top:0;font-size:1.5rem">Lewis &amp; Seely Appraisals, LLC</h2></div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="position-relative lazyloaded" style="padding:100px 0;background-attachment:fixed;background-size:cover;background-image:url('Background-Image-01.png');">
+      <div class="bg-accent-secondary position-absolute w-100 h-100" style="top:0;left:0;opacity:.85;"></div>
+      <div class="position-absolute w-100" style="height:150px;top:0;left:0;background:linear-gradient(180deg, rgba(var(--accent-secondary-rgb), 1) 0%, rgba(var(--accent-secondary-rgb), 0) 100%);"></div>
+      <div class="position-absolute w-100" style="height:150px;bottom:0;left:0;background:linear-gradient(0deg, rgba(var(--accent-secondary-rgb), 1) 0%, rgba(var(--accent-secondary-rgb), 0) 100%);"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-9 text-white" style="padding-bottom:50px;">
+            <h2>Strategic Clarity: Translating Complex Rural Land Data into Courtroom Certainty</h2>
+            <p>Stacy W. Jackson gives legal teams the definitive answers needed to resolve high-stakes cases involving agricultural land valuation, eminent domain compensation, conservation easement disputes, and rural property damage claims.</p>
+            <p>Leveraging 25 years of hands-on experience as a MAI and ARA designated appraiser, Stacy cuts through technical ambiguity to deliver scientifically grounded and highly persuasive expert opinions in plain language across Texas, Arkansas, Louisiana, and Oklahoma.</p>
+          </div>
+          <div class="w-100 d-flex flex-wrap text-white">
+            <div class="col-md-6">
+              <div class="d-flex mb-4">
+                <div style="margin-right:20px;margin-top:4px;">
+                  <svg fill="var(--accent-primary)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.6 454.16" class="position-absolute" style="width:15px;height:15px;object-fit:contain;top:5px;">
+                    <g><g><g><g>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19l-91.14-91.14L27.56,293.61c-36.75,36.75-36.75,96.3,0,133.04,18.35,18.35,42.46,27.5,66.52,27.5s48.17-9.15,66.52-27.5l157.62-157.67c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19L160.6,27.52C123.86-9.17,64.3-9.17,27.56,27.52,9.21,45.92.01,69.98.01,94.05s9.2,48.13,27.55,66.52l199.52,199.57,91.14-91.14c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                    </g></g></g></g>
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="h3">MAI and ARA Credentials Courts Respect</h2>
+                  <p>He holds the two most trusted appraisal credentials for rural land. Courts already know and trust these names.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex mb-4">
+                <div style="margin-right:20px;margin-top:4px;">
+                  <svg fill="var(--accent-primary)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.6 454.16" class="position-absolute" style="width:15px;height:15px;object-fit:contain;top:5px;">
+                    <g><g><g><g>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19l-91.14-91.14L27.56,293.61c-36.75,36.75-36.75,96.3,0,133.04,18.35,18.35,42.46,27.5,66.52,27.5s48.17-9.15,66.52-27.5l157.62-157.67c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19L160.6,27.52C123.86-9.17,64.3-9.17,27.56,27.52,9.21,45.92.01,69.98.01,94.05s9.2,48.13,27.55,66.52l199.52,199.57,91.14-91.14c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                    </g></g></g></g>
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="h3">Knows How Farms and Ranches Lose Value</h2>
+                  <p>He finds exactly what hurt the land's value — fire, contamination, easements, or bad neighbor activity — and can prove it.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex mb-4">
+                <div style="margin-right:20px;margin-top:4px;">
+                  <svg fill="var(--accent-primary)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.6 454.16" class="position-absolute" style="width:15px;height:15px;object-fit:contain;top:5px;">
+                    <g><g><g><g>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19l-91.14-91.14L27.56,293.61c-36.75,36.75-36.75,96.3,0,133.04,18.35,18.35,42.46,27.5,66.52,27.5s48.17-9.15,66.52-27.5l157.62-157.67c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19L160.6,27.52C123.86-9.17,64.3-9.17,27.56,27.52,9.21,45.92.01,69.98.01,94.05s9.2,48.13,27.55,66.52l199.52,199.57,91.14-91.14c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                    </g></g></g></g>
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="h3">Explains Complex Land Deals in Plain English</h2>
+                  <p>Juries don't know what timberland or mitigation banking is worth. He makes it simple enough for anyone to understand.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex mb-4">
+                <div style="margin-right:20px;margin-top:4px;">
+                  <svg fill="var(--accent-primary)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.6 454.16" class="position-absolute" style="width:15px;height:15px;object-fit:contain;top:5px;">
+                    <g><g><g><g>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19l-91.14-91.14L27.56,293.61c-36.75,36.75-36.75,96.3,0,133.04,18.35,18.35,42.46,27.5,66.52,27.5s48.17-9.15,66.52-27.5l157.62-157.67c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19L160.6,27.52C123.86-9.17,64.3-9.17,27.56,27.52,9.21,45.92.01,69.98.01,94.05s9.2,48.13,27.55,66.52l199.52,199.57,91.14-91.14c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                    </g></g></g></g>
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="h3">Deep Knowledge of Eminent Domain Rules</h2>
+                  <p>He knows what the government owes your client when it takes their land — and he can prove it in court with credible data.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex mb-4">
+                <div style="margin-right:20px;margin-top:4px;">
+                  <svg fill="var(--accent-primary)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.6 454.16" class="position-absolute" style="width:15px;height:15px;object-fit:contain;top:5px;">
+                    <g><g><g><g>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19l-91.14-91.14L27.56,293.61c-36.75,36.75-36.75,96.3,0,133.04,18.35,18.35,42.46,27.5,66.52,27.5s48.17-9.15,66.52-27.5l157.62-157.67c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19L160.6,27.52C123.86-9.17,64.3-9.17,27.56,27.52,9.21,45.92.01,69.98.01,94.05s9.2,48.13,27.55,66.52l199.52,199.57,91.14-91.14c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                    </g></g></g></g>
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="h3">Conservation Easement Disputes Are His Specialty</h2>
+                  <p>IRS fights over easement deductions are complicated. He has the MAI and ARA background to handle them from both sides.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="d-flex mb-4">
+                <div style="margin-right:20px;margin-top:4px;">
+                  <svg fill="var(--accent-primary)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335.6 454.16" class="position-absolute" style="width:15px;height:15px;object-fit:contain;top:5px;">
+                    <g><g><g><g>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19l-91.14-91.14L27.56,293.61c-36.75,36.75-36.75,96.3,0,133.04,18.35,18.35,42.46,27.5,66.52,27.5s48.17-9.15,66.52-27.5l157.62-157.67c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                      <path fill="var(--accent-primary)" d="M318.22,185.19L160.6,27.52C123.86-9.17,64.3-9.17,27.56,27.52,9.21,45.92.01,69.98.01,94.05s9.2,48.13,27.55,66.52l199.52,199.57,91.14-91.14c10.73-10.73,17.37-25.55,17.37-41.9s-6.64-31.17-17.37-41.9Z"></path>
+                    </g></g></g></g>
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="h3">Covers Four States Without Missing a Beat</h2>
+                  <p>Texas, Arkansas, Louisiana, and Oklahoma. He knows the land markets and local rules in all four states.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="position-relative bg-accent-secondary text-white steps" style="padding:50px 0;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-12 text-center" style="padding-bottom:50px;">
+            <h2>How to Work with an Agricultural Real Estate Expert</h2>
+          </div>
+          <div class="w-100 d-flex flex-wrap text-white">
+            <div class="col-lg-4 col-md-6"><div>
+              <img src="Step-01.png" alt="Submit your case" style="height:300px;object-fit:cover;" class="w-100 border-radius">
+              <div>
+                <h2 class="h3" style="margin-top:18px">Submit Your Case</h2>
+                <p>Share the property type, dispute details, and key documents. Stacy confirms whether the matter falls within his practice areas across TX, AR, LA, or OK.</p>
+              </div>
+            </div></div>
+            <div class="col-lg-4 col-md-6"><div>
+              <img src="Step-02.png" alt="Property and data analysis" style="height:300px;object-fit:cover;" class="w-100 border-radius">
+              <div>
+                <h2 class="h3" style="margin-top:18px">Property &amp; Data Analysis</h2>
+                <p>He reviews appraisals, comparable sales, land records, easement documents, and damage reports to build his opinion on solid, defensible ground.</p>
+              </div>
+            </div></div>
+            <div class="col-lg-4 col-md-6"><div>
+              <img src="Step-03.png" alt="Reports and testimony" style="height:300px;object-fit:cover;" class="w-100 border-radius">
+              <div>
+                <h2 class="h3" style="margin-top:18px">Reports &amp; Testimony</h2>
+                <p>Receive a clear, court-ready expert report. When the time comes, Stacy testifies at deposition or trial in language any judge or jury can follow.</p>
+              </div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEGRATIONS / DELIVERABLES -->
+    <section class="position-relative bg-gradient-black-top-secondary-bottom text-white" style="padding:50px 0 50px;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-9 text-center">
+            <h2>What Stacy Delivers for Your Case</h2>
+            <p>Stacy produces analysis and reporting that attorneys can actually use — from comparable sales maps to eminent domain compensation summaries. His deliverables are formatted for Rule 26 disclosure, deposition, and trial.</p>
+            <img src="Integration.png" style="width:100%;height:auto;" alt="Agricultural real estate expert deliverables" />
+            <a class="btn-main d-inline-block small contact-expert" href="#expert-opinion">Get Expert Opinion</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="position-relative bg-accent-secondary text-white" style="padding:100px 0;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 text-center" style="padding-bottom:50px;">
+            <h2>What Attorneys Say About Working with Stacy</h2>
+            <div class="divider mx-auto"></div>
+          </div>
+          <div class="w-100 d-flex flex-wrap">
+            <div class="col-md-6" style="padding:15px;">
+              <div style="background:rgba(255,255,255,0.05);border-radius:16px;padding:30px;border:1px solid rgba(250,211,131,0.2);height:100%;">
+                <p style="color:rgba(255,255,255,0.85);font-style:italic;">"Stacy's eminent domain report was airtight. He explained comparable sales to our jury like a teacher, not a technician. We won a significantly higher award than the state offered. He is the first call I make on any condemnation case."</p>
+                <p class="bold" style="color:var(--accent-primary);margin:0;">David R. Hollingsworth</p>
+                <p style="margin:0;font-size:0.85rem;">Trial Attorney, Texas</p>
+              </div>
+            </div>
+            <div class="col-md-6" style="padding:15px;">
+              <div style="background:rgba(255,255,255,0.05);border-radius:16px;padding:30px;border:1px solid rgba(250,211,131,0.2);height:100%;">
+                <p style="color:rgba(255,255,255,0.85);font-style:italic;">"We retained Stacy on a conservation easement dispute involving IRS penalties. His MAI and ARA credentials gave our expert report instant credibility. The opposing expert couldn't touch his methodology. Outstanding work from start to finish."</p>
+                <p class="bold" style="color:var(--accent-primary);margin:0;">Lauren M. Castillo</p>
+                <p style="margin:0;font-size:0.85rem;">Tax Litigation Counsel, Arkansas</p>
+              </div>
+            </div>
+            <div class="col-md-6" style="padding:15px;">
+              <div style="background:rgba(255,255,255,0.05);border-radius:16px;padding:30px;border:1px solid rgba(250,211,131,0.2);height:100%;">
+                <p style="color:rgba(255,255,255,0.85);font-style:italic;">"Our client's farm was damaged by an industrial neighbor. Stacy's diminution in value analysis was detailed, defensible, and easy to explain in court. He held up perfectly in deposition and never got rattled under cross-examination."</p>
+                <p class="bold" style="color:var(--accent-primary);margin:0;">James T. Broussard</p>
+                <p style="margin:0;font-size:0.85rem;">Plaintiff's Attorney, Louisiana</p>
+              </div>
+            </div>
+            <div class="col-md-6" style="padding:15px;">
+              <div style="background:rgba(255,255,255,0.05);border-radius:16px;padding:30px;border:1px solid rgba(250,211,131,0.2);height:100%;">
+                <p style="color:rgba(255,255,255,0.85);font-style:italic;">"Stacy handled a complex timberland valuation that three other appraisers turned down. He knew the market, knew the data, and delivered a report we could use in court. An exceptional expert on rural and natural resource disputes."</p>
+                <p class="bold" style="color:var(--accent-primary);margin:0;">Michelle K. Tran</p>
+                <p style="margin:0;font-size:0.85rem;">Defense Counsel, Oklahoma</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS -->
+    <section class="position-relative bg-gradient-secondary-top-black-bottom text-white" style="padding:150px 0 50px;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-6 order-md-1 order-2" style="padding-top:15px;">
+            <h2 style="font-size:28px">Frequently Asked Questions</h2>
+            <div class="divider" style="margin-left:0;"></div>
+            <div style="height:50px" aria-hidden="true"></div>
+
+            <div class="accordion position-relative" style="border-bottom:1px solid #D5D8DC;padding-right:15px;">
+              <div class="position-absolute chevron"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168.38 321.74"><polygon fill="var(--accent-primary)" points=".5 1.17 167.65 160.87 .5 320.57 .5 1.17"></polygon></svg></div>
+              <h3 class="button" style="cursor:pointer">01.) What types of cases are you best suited for?</h3>
+              <div class="accordion-content"><div class="accordion-content-inner"><p style="margin:0;">Cases involving agricultural land valuation, eminent domain and condemnation, conservation easements, IRS tax disputes, timberland and natural resource valuation, diminution in value from fire or detrimental conditions, and federal or state land acquisitions including Yellow Book assignments.</p></div></div>
+            </div>
+
+            <div class="accordion position-relative" style="border-bottom:1px solid #D5D8DC;padding-right:15px;">
+              <div class="position-absolute chevron"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168.38 321.74"><polygon fill="var(--accent-primary)" points=".5 1.17 167.65 160.87 .5 320.57 .5 1.17"></polygon></svg></div>
+              <h3 class="button" style="cursor:pointer">02.) What states do you serve?</h3>
+              <div class="accordion-content"><div class="accordion-content-inner"><p style="margin:0;">Stacy serves Texas, Arkansas, Louisiana, and Oklahoma. He is available for case review, written expert reports, depositions, and trial testimony throughout all four states.</p></div></div>
+            </div>
+
+            <div class="accordion position-relative" style="border-bottom:1px solid #D5D8DC;padding-right:15px;">
+              <div class="position-absolute chevron"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168.38 321.74"><polygon fill="var(--accent-primary)" points=".5 1.17 167.65 160.87 .5 320.57 .5 1.17"></polygon></svg></div>
+              <h3 class="button" style="cursor:pointer">03.) Do you hold recognized professional designations?</h3>
+              <div class="accordion-content"><div class="accordion-content-inner"><p style="margin:0;">Yes. Stacy holds the MAI designation from the Appraisal Institute and the ARA designation from the American Society of Farm Managers and Rural Appraisers — the two most respected credentials in real estate and agricultural appraisal nationwide.</p></div></div>
+            </div>
+
+            <div class="accordion position-relative" style="border-bottom:1px solid #D5D8DC;padding-right:15px;">
+              <div class="position-absolute chevron"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168.38 321.74"><polygon fill="var(--accent-primary)" points=".5 1.17 167.65 160.87 .5 320.57 .5 1.17"></polygon></svg></div>
+              <h3 class="button" style="cursor:pointer">04.) Can you explain rural land values to a judge or jury with no farming background?</h3>
+              <div class="accordion-content"><div class="accordion-content-inner"><p style="margin:0;">Yes. Translating technical appraisal methodology into plain language is central to his role as an expert witness. He consistently presents findings in a way that non-technical audiences can follow and trust — in deposition and at trial.</p></div></div>
+            </div>
+
+            <div class="accordion position-relative" style="border-bottom:1px solid #D5D8DC;padding-right:15px;">
+              <div class="position-absolute chevron"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168.38 321.74"><polygon fill="var(--accent-primary)" points=".5 1.17 167.65 160.87 .5 320.57 .5 1.17"></polygon></svg></div>
+              <h3 class="button" style="cursor:pointer">05.) Do you work for both plaintiffs and defendants?</h3>
+              <div class="accordion-content"><div class="accordion-content-inner"><p style="margin:0;">Yes. Stacy is available for retention on both sides of a dispute. His opinions are based on the data, the market, and accepted appraisal methodology — not which side is retaining her.</p></div></div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6 h-auto">
+            <div class="position-relative h-100">
+              <img src="FAQs.png" alt="Stacy W. Jackson Agricultural Real Estate Expert Witness" class="w-100 h-100 position-lg-absolute" style="border-radius:8px;object-fit:cover;object-position:top;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO VALUE / CONTACT FORM -->
+    <section class="position-relative bg-gradient-secondary-top-white-bottom" style="padding:100px 0;" id="expert-opinion">
+      <div class="container">
+        <div class="row justify-content-center bg-accent border-radius" style="padding:35px 25px 0;">
+          <div class="col-lg-6">
+            <h2>Get a Clear Opinion on Your Land Dispute</h2>
+            <div class="divider" style="background:var(--accent-secondary);margin-left:0;"></div>
+            <p style="color:#111;">Retain Stacy Jackson to analyze agricultural valuations, eminent domain compensation, and conservation easement disputes — delivering court-ready reports and testimony that hold up across Texas, Arkansas, Louisiana, and Oklahoma.</p>
+            <img src="Expert.png" alt="Stacy W. Jackson MAI ARA" style="bottom:0;width:120px;height:auto;" class="position-lg-absolute">
+          </div>
+          <div class="col-lg-6">
+            <div class="position-absolute d-none d-lg-block" style="height:75%;width:1px;background:gray;top:50%;transform:translate(0,-50%);"></div>
+            <div style="padding:0 25px 25px;">
+              <h3>Get Expert Opinion</h3>
+              <div class="gform_wrapper">
+                <form method="post" action="/">
+                  <div class="row">
+                    <div class="col-md-6 gfield">
+                      <label for="name">Name</label>
+                      <input id="name" name="name" type="text" required>
+                    </div>
+                    <div class="col-md-6 gfield">
+                      <label for="email">Email</label>
+                      <input id="email" name="email" type="email" required>
+                    </div>
+                    <div class="col-md-6 gfield">
+                      <label for="phone">Phone</label>
+                      <input id="phone" name="phone" type="tel" required>
+                    </div>
+                    <div class="col-md-6 gfield">
+                      <label for="law-firm">Law Firm</label>
+                      <input id="law-firm" name="law-firm" type="text">
+                    </div>
+                    <div class="col-12 gfield">
+                      <label for="details">Additional Case Details</label>
+                      <textarea id="details" name="details" rows="3"></textarea>
+                    </div>
+                    <div class="col-12 gfield" style="margin-bottom:-55px;">
+                      <button type="submit" class="btn-main gform_button">Get Expert Opinion</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <section class="position-relative bg-white" style="padding:50px 0;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-3 col-md-6 col-12">
+            <a href="/" title="Homepage link for Stacy W. Jackson Expert Witness">
+              <div style="" id="logoMain">
+                <img src="Logo.png" alt="Stacy W. Jackson Expert Witness logo">
+              </div>
+              <div class="divider" style="background:var(--accent-secondary);margin-left:0;"></div>
+            </a>
+            Stacy W. Jackson, MAI, ARA, is an agricultural real estate expert witness with 25 years valuing farms, ranches, timberland, and conservation easements. He delivers court-ready appraisals and testimony for eminent domain, IRS, and damage disputes across TX, AR, LA, and OK.
+            <p class="bold" style="margin-bottom:0;margin-top:16px;">Email Expert</p>
+            <a class="email" href="mailto:stacy@lewisandseely.com">stacy@lewisandseely.com</a>
+          </div>
+
+          <div class="col-12 desktop-hidden" style="padding:25px;"></div>
+
+          <div class="col-lg-6 col-12">
+            <h2 class="h4">Agricultural Real Estate Expert Witness</h2>
+            <svg style="width:200px;" id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 542.9 8.73">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: url(#linear-gradient);
+        stroke-miterlimit: 10;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="37.12" y1="4.37" x2="542.9" y2="4.37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="var(--accent-primary)"/>
+      <stop offset="1" stop-color="var(--accent-tertiary)"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" y1="4.36" x2="27.47" y2="4.36" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <line class="cls-2" x1="37.12" y1="4.37" x2="542.9" y2="4.37"/>
+      <polygon class="cls-1" points="22.56 8.73 0 8.73 4.91 0 27.47 0 22.56 8.73"/>
+    </g>
+  </g>
+</svg>
+            <div class="menu-footer-container">
+              <ul id="menu-footer" class="menu list-unstyled mb-0 flex-column align-items-start">
+                <li><a href="/services/expert-witness/">Expert Witness Services</a></li>
+                <li><a href="/services/consulting/">Consulting &amp; Case Analysis</a></li>
+                <li><a href="/services/agricultural-land-valuation/">Agricultural Land Valuation</a></li>
+                <li><a href="/services/eminent-domain/">Eminent Domain &amp; Condemnation</a></li>
+                <li><a href="/services/conservation-easements/">Conservation Easements</a></li>
+                <li><a href="/about/">About Stacy Jackson</a></li>
+                <li><a href="#expert-opinion">Get Expert Opinion</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 desktop-hidden" style="padding:25px;"></div>
+
+          <div class="col-lg-3 col-12">
+            <h2 class="h4">Contact Expert</h2>
+            <svg style="width:200px;" id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 542.9 8.73">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: url(#linear-gradient);
+        stroke-miterlimit: 10;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="37.12" y1="4.37" x2="542.9" y2="4.37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="var(--accent-primary)"/>
+      <stop offset="1" stop-color="var(--accent-tertiary)"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" y1="4.36" x2="27.47" y2="4.36" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <line class="cls-2" x1="37.12" y1="4.37" x2="542.9" y2="4.37"/>
+      <polygon class="cls-1" points="22.56 8.73 0 8.73 4.91 0 27.47 0 22.56 8.73"/>
+    </g>
+  </g>
+</svg>
+            <div class="d-flex" style="padding:15px 0;">
+              <img src="https://forensicpathologist.latinowebstudio.com/wp-content/uploads/2025/11/Phone.png" class="h-auto" alt="" style="width:15px;margin-right:15px;object-fit:contain;">
+              <div class="bold">
+                <a class="phone bold" href="tel:9368009230">(936) 632-4230</a><br>
+                <a class="phone bold" href="tel:9038208499">(903) 820-8499</a>
+              </div>
+            </div>
+            <hr>
+            <div class="d-flex" style="padding:15px 0;">
+              <img src="https://forensicpathologist.latinowebstudio.com/wp-content/uploads/2025/11/Working-Hours.png" class="h-auto" alt="" style="width:15px;margin-right:15px;object-fit:contain;">
+              <p class="bold" style="margin:0;">Monday - Friday:<br>08:00 am – 06:00 pm CST<br><br>Saturday - Sunday:<br>Closed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu" class="modal-custom mobile-menu" style="opacity:0;pointer-events:none;">
+      <div class="modal-content-menu modal-content-custom" style="padding:150px 15px;background:var(--accent-secondary);margin-top:0;margin-left:auto;margin-bottom:0;border-left:0;border-bottom:0;border-bottom-left-radius:0;border-top-left-radius:0;height:100vh;">
+        <span class="close-custom" id="navMenuClose">×</span>
+        <div style="width:100%;max-width:165px;" id="logoMain">
+          <a href="/" title="Stacy W. Jackson Expert Witness">
+            <div id="logoMain" style="min-width:100px;width:100%;transition:all .25s ease-in-out;">
+              <img src="Logo.png" alt="Stacy W. Jackson Expert Witness logo">
+            </div>
+          </a>
+        </div>
+        <div class="menu-primary-container mt-4">
+          <ul id="menu-primary-1" class="menu list-unstyled mb-0 flex-column align-items-start">
+            <li><a href="/services/expert-witness/">Expert Witness Services</a></li>
+            <li><a href="/services/agricultural-land-valuation/">Agricultural Land Valuation</a></li>
+            <li><a href="/services/eminent-domain/">Eminent Domain &amp; Condemnation</a></li>
+            <li><a href="/services/conservation-easements/">Conservation Easements</a></li>
+            <li><a href="/about/">About Stacy Jackson</a></li>
+          </ul>
+        </div>
+        <div class="mt-4">
+          <a class="btn-main d-inline-block small contact-expert" href="#expert-opinion">Get Expert Opinion</a>
+          <a class="btn-main white d-inline-block small cv-download mt-2" href="/wp-content/uploads/2026/Stacy-Jackson-CV.pdf" target="_blank">CV Download</a>
+          <div style="margin:15px 0;">
+            <span>Call Expert: </span>
+            <a href="tel:9038208499" class="text-link d-inline-block phone">(903) 820-8499</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenu = document.getElementById("mobileMenu");
+    const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+    const navMenuClose = document.getElementById("navMenuClose");
+
+    if (mobileMenuToggle && mobileMenu) {
+      mobileMenuToggle.addEventListener("click", function () {
+        mobileMenu.classList.add("is-open");
+      });
+    }
+
+    if (navMenuClose && mobileMenu) {
+      navMenuClose.addEventListener("click", function () {
+        mobileMenu.classList.remove("is-open");
+      });
+    }
+
+    if (mobileMenu) {
+      mobileMenu.addEventListener("click", function (event) {
+        if (event.target === mobileMenu) {
+          mobileMenu.classList.remove("is-open");
+        }
+      });
+    }
+
+    document.querySelectorAll(".accordion .button").forEach(function (button) {
+      button.addEventListener("click", function () {
+        const item = button.closest(".accordion");
+        item.classList.toggle("active");
+      });
+    });
+  </script>
+</body>
+</html>
